@@ -6,7 +6,7 @@ function App() {
   const [notes, setNotes] = useState([]);
   const [text, setText] = useState('');
 
-  const API = 'http://localhost:5000/api/notes';
+  const API = 'https://simplenotes-aa-10.vercel.app/';
 
   const fetchNotes = async () => {
     const res = await axios.get(API);
